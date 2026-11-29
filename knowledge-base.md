@@ -6,6 +6,25 @@ format and source guidance.
 
 ---
 
+## 2026-11-29
+
+### [CONFIRMED] Google launches a Search Ranking Hub on Search Central — MAJOR
+Google added three new pages to Search Central around November 24, 2026 — "Our principles for ranking results," "How to stay informed on Google Search ranking updates," and "Submit feedback about ranking changes in Google Search" — consolidating ranking-update notices, a status-dashboard pointer, and a new feedback channel into one hub. Site owners can flag ranking-update issues through a dedicated feedback form; Google says submissions are reviewed in aggregate to spot systemic problems, not as individual ranking appeals. The hub also surfaces existing AI-related controls (Google-Extended in robots.txt for AI training/grounding, and the Search generative AI control in Search Console governing inclusion in AI Overviews/AI Mode) in one place, though it doesn't add new ranking factors or explain individual ranking drops. This was not previously logged here despite predating the 2026-11-27 entry on the December core update pre-announcement, which it is directly tied to.
+Independently reported by multiple SEO trade outlets (RelevantAudience, SEOForum, CrawlVision, auto-post.io, Globital Marketing, and others) describing the same three-page launch and feedback mechanism — consistent corroboration of a Google-initiated launch, though no direct fetch of Google's own Search Central pages was possible this run (see Evidence).
+**What this means:** This is the concrete follow-through on the pre-announcement policy shift logged here 2026-11-27 — Google is building actual communication/feedback infrastructure around ranking updates, not just promising advance notice. Tell clients there's now an official channel to flag suspected ranking-update problems (aggregate-only, not an appeals process), and point them to the new "principles" and "staying informed" pages as a standing reference. This hub is likely where the December 2026 core update's actual rollout start will first be flagged.
+Sources: [RelevantAudience](https://www.relevantaudience.com/seo/google-search-ranking-hub-principles-feedback/), [SEOForum](https://seoforum.com/news/google-launches-a-search-ranking-hub-and-clarifies-google-extended-controls), [CrawlVision](https://www.crawlvision.com/news/google-launches-new-search-ranking-hub/), [Globital Marketing](https://www.globitalmarketing.com/industry-updates/googles-new-ranking-hub-a-useful-map-not-a-magic-door/)
+Evidence: search-result snippets and secondary trade-press coverage only — developers.google.com and seroundtable.com (including Search Engine Roundtable's original piece, seroundtable.com/google-search-ranking-hub-42616.html) were both blocked by the egress proxy this run (WebFetch returned ENOTFOUND), so neither Google's own Search Central pages nor SER's coverage could be independently fetched; corroboration rests on agreement across several independent secondary outlets in search snippets.
+
+### [CHATTER] Google job listing references an unexplained internal system called "StarSearch" tied to Discover feed ranking
+Barry Schwartz (Search Engine Roundtable, ~Nov 23, 2026) spotted a Google job posting for a Senior Software Engineer on Discover Feed Recommendations that references evolving "StarSearch" into a "gatekeeper" for Discover's content ecosystem, alongside other internal terms (AIGC, Zero-History Discovery, Feed Ranking) tied to surfacing fresh/niche creator content and pruning low-engagement content. Schwartz says he found zero other public information on StarSearch after checking Google and various AI tools, and Google hasn't commented.
+**Corroboration:** Single source (one job listing, relayed by one outlet); no independent confirmation, reproduction, or Google comment found this run.
+**What would confirm or kill it:** Google commenting on what StarSearch is, other job postings or leaks referencing it, or a visible shift in Discover's content mix (more niche/fresh creator content, faster pruning of low-engagement pieces) would support it; the listing being edited or pulled with no further trace would leave it unconfirmed.
+**What this means:** Nothing actionable yet, but worth a watch-item for clients relying on Google Discover traffic — if "StarSearch" turns out to be a real ranking/gatekeeping system for Discover, it would directly affect how fresh/niche content earns Discover placement, which is content-strategy (GEO-adjacent) territory rather than traditional query-based SEO.
+Sources: [Search Engine Roundtable](https://www.seroundtable.com/google-starsearch-42594.html)
+Evidence: search-result snippets only — seroundtable.com was blocked by the egress proxy this run (WebFetch returned ENOTFOUND), so the article body and job-listing screenshot could not be independently viewed.
+
+---
+
 ## 2026-11-27
 
 ### [ANTICIPATED] Google preannounces a December 2026 core update — first time pre-announcing a core update in advance — MAJOR
