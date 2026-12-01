@@ -6,6 +6,16 @@ format and source guidance.
 
 ---
 
+## 2026-12-01
+
+### [ANTICIPATED] Google faces a December 3 UK deadline to add AI Overviews/AI Mode click data to Search Console — MAJOR
+Under the UK Competition and Markets Authority's Publisher Conduct Requirement on Google (issued June 3, 2026), Google is required to give UK publishers impression, click, and click-through-rate data for AI Overviews and AI Mode — broken out from ordinary organic search — through a reporting channel such as Search Console, with a first compliance milestone landing December 3, 2026 (a formal compliance report to the CMA covering June 3–Dec 3 is separately due January 3, 2027). Today's Search Console generative AI performance report currently shows impressions only; AI-feature clicks are folded into the standard Performance report's all-web-results totals, with no click/CTR breakout for AI Overviews or AI Mode specifically. Barry Schwartz (Search Engine Roundtable, Nov 29-30, 2026) reported, citing an unnamed source, that Google is adding click data to the generative AI report "in the coming weeks" — but Google has not confirmed this, and Gary Illyes said as recently as Nov 2 there was "nothing to announce yet." Coverage notes Google's holiday code freeze could push any rollout past the Dec 3 date regardless of the regulatory deadline.
+**What this means:** The regulatory deadline itself is a matter of official record, so flag it to any client with meaningful UK traffic as a near-term date to watch; but the specific claim that click/CTR data lands in Search Console around Dec 3 rests on one anonymous source via Schwartz, unconfirmed by Google. If it ships, this is the first real click-through signal practitioners have had for AI Overviews/AI Mode — worth testing and benchmarking immediately, and worth watching for whether Google extends it beyond the UK. If Dec 3 passes with no visible change, that gap (regulatory mandate vs. actual rollout) is itself worth noting to clients who were expecting it.
+Sources: [PPC Land](https://ppc.land/google-faces-a-december-3-uk-deadline-to-share-clicks-from-its-ai-answers/), [dev.to](https://dev.to/alifar/uk-cma-requires-google-to-provide-ai-search-click-data-to-publishers-319d), [AGTP (X), relaying Schwartz](https://x.com/AGTPinsights/status/2127166564520644952)
+Evidence: search-result snippets only — ppc.land, seroundtable.com (Schwartz's original piece), remoteworkeurope.eu, and roardigital.co.uk were all blocked by the egress proxy this run (WebFetch returned ENOTFOUND), so no article body could be independently fetched; corroboration rests on several secondary outlets relaying the same underlying Schwartz scoop in search snippets, not independent sourcing of the "coming weeks" claim.
+
+---
+
 ## 2026-11-29
 
 ### [CONFIRMED] Google launches a Search Ranking Hub on Search Central — MAJOR
