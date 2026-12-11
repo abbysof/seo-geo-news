@@ -6,6 +6,28 @@ format and source guidance.
 
 ---
 
+## 2026-12-11
+
+### [CONFIRMED] Google's December 2026 spam update finishes rolling out in about 28 hours — the fifth spam update of 2026 — MAJOR
+Google's Search Status Dashboard shows the December 2026 spam update began rolling out December 8, 2026 (around 3:00am ET) and completed December 9, 2026 at 7:43am ET — roughly 28 hours, one of the shortest spam-update windows of the year (versus ~2 days for June/August and ~13.5 days for September 2026, logged here Oct 8). Coverage flags a discrepancy in Google's own guidance on expected length: the Search Status Dashboard said the rollout "may take up to a week," while a Google LinkedIn post reportedly said "up to two weeks" — Google hasn't explained the gap, and some outlets are therefore still watching through roughly Dec 15-22 for a possible second wave. It's global, all-languages, and Google has not disclosed which specific spam behaviors it targets, consistent with prior 2026 spam updates. This is distinct from the pre-announced December 2026 core update (logged here 2026-11-27/29), which per a Google spokesperson comment is "not imminent" and has not started as of this run.
+**What this means:** A confirmed, completed spam-policy enforcement action — if a client saw ranking or traffic movement Dec 8-9, this is a real, named cause to check against Search Console (scaled-content-abuse and site-reputation-abuse remain the usual targets for these updates), and Google's own guidance is to wait at least a week past completion (so past Dec 16) before drawing conclusions, especially given the unresolved one-week-vs-two-week guidance conflict.
+Sources: [Search Engine Roundtable](https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html), [PPC Land](https://ppc.land/up-to-a-week-up-to-two-googles-december-spam-update-took-28-hours/), [Search Engine Journal](https://searchenginejournal.com/google-announces-december-2026-spam-update/600601), [HackerNoon](https://hackernoon.com/google-rolls-out-its-december-2026-spam-update-the-fifth-this-year)
+Evidence: search-result snippets only — seroundtable.com, ppc.land, and hackernoon.com were all blocked by the egress proxy this run (DNS resolution failures).
+
+### [CONFIRMED] Search Console's "precision improvements" to branded-query classification quietly shrink branded click/impression counts from Dec 5
+Google's Search Console "Data anomalies" help documentation reportedly now attributes a drop in branded-query clicks and impressions, starting December 5, 2026, to "precision improvements in branded query classification" — i.e., Google's internal, AI-assisted system now classifies fewer queries as "branded" than before, with no option for site owners to add, remove, or correct brand terms, and Google says the change is internal to Search Console reporting only and doesn't affect Search itself. Coverage notes the explanatory annotation wasn't visible in the UI at first and only appeared the following day. No dedicated Google Search Central announcement was found for the change itself; it surfaces via the help-center anomalies note.
+**What this means:** Any client-reporting workflow that filters Search Console's branded-queries filter (introduced Nov 2025) for branded-vs-nonbranded splits should expect a step-change drop in branded clicks/impressions on or after Dec 5 that has nothing to do with real traffic or ranking changes — flag it proactively so a client doesn't misread it as a ranking problem.
+Sources: [Search Engine Roundtable](https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html), [PPC Land](https://ppc.land/googles-search-console-counts-fewer-searches-as-branded-from-december-5/)
+Evidence: search-result snippets only — seroundtable.com and ppc.land were blocked by the egress proxy this run.
+
+### [CONFIRMED] Search Console API adds generative-AI performance data and "platform properties" (YouTube/Instagram/TikTok/X)
+Google added an optional scope to the Search Analytics API (Dec 9, 2026) exposing the same AI clicks/impressions/CTR data already in the Generative AI performance UI reports (Search and Discover, logged here 2026-12-01/03) for programmatic/BigQuery export — though query-level detail and average position for AI results are still unavailable via the API. Alongside it, Google added "platform properties" to the Sites/Search Analytics APIs, letting verified YouTube, Instagram, TikTok, and X properties report Search/Discover/News performance data (including BigQuery export); platform-property history starts at verification date, and properties can't yet be added/removed via the API.
+**What this means:** Pure measurement-tooling expansion, not a ranking or citation-behavior change — useful for any client-reporting pipeline that wants AI Overviews/AI Mode performance data automated into dashboards rather than pulled by hand from the UI, and relevant for clients running branded social accounts (YouTube/IG/TikTok/X) who want that traffic in the same BigQuery pipeline as their site's Search data.
+Sources: [Search Engine Roundtable](https://seroundtable.com/google-sc-ai-api-access-42726.html), [Magica](https://magica.com/news/google-search-console-api-ai-performance-platform-properties)
+Evidence: search-result snippets only — seroundtable.com was blocked by the egress proxy this run; magica.com was not independently fetched.
+
+---
+
 ## 2026-12-09
 
 ### [CONFIRMED] Google rolls out a "navigational site card" in AI Mode for brand searches — MAJOR
