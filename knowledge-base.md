@@ -6,6 +6,17 @@ format and source guidance.
 
 ---
 
+## 2026-12-14
+
+### [CHATTER] Barry Schwartz flags "significant signs" of ranking volatility ahead of Google's still-unstarted December core update
+Search Engine Roundtable reported December 11, 2026 that third-party volatility signals showed notable movement in Google rankings even though Google had not announced the start of the pre-announced December 2026 core update (preannounced Nov 24; per this log's 2026-12-11 entries, still not live as of that date). Schwartz speculated Google could be live-testing the upcoming core update. As of this run (Dec 14), no source found confirms the core update has actually started — Google's Search Status Dashboard could not be independently checked this run (see Evidence) and no other outlet was found repeating or quantifying the volatility claim.
+**Corroboration:** Single source (Barry Schwartz/Search Engine Roundtable) describing unspecified "significant signs" — no named volatility-tracker reading, no independent second outlet, and no further corroboration found this run. This sits below the bar for a well-corroborated signal; logged as a watch-item, not confirmed volatility.
+**What would confirm or kill it:** Google announcing the core update's start on the Search Status Dashboard would retroactively confirm this was an early tell; a volatility-tracker (Semrush Sensor, Mozcast, Algoroo) spike corroborating the same window, or additional independent practitioner reports, would strengthen it. Continued silence from Google and no tracker corroboration would leave it a one-off observation.
+Sources: [Search Engine Roundtable](https://seroundtable.com/google-pre-core-update-volatility-42744.html)
+Evidence: search-result snippets only — seroundtable.com was blocked by the egress proxy this run (DNS resolution failure); status.search.google.com and ppc.land were also blocked, so Google's own dashboard status could not be checked directly.
+
+---
+
 ## 2026-12-11
 
 ### [CONFIRMED] Google's December 2026 spam update finishes rolling out in about 28 hours — the fifth spam update of 2026 — MAJOR
