@@ -6,6 +6,18 @@ format and source guidance.
 
 ---
 
+## 2026-12-15
+
+### [CHATTER] Third-party tracker reports AI Overviews external links collapsed from ~71% to 15% of responses in days — MAJOR
+Search Engine Roundtable reported December 11, 2026 that David Konitzny of Peec AI reran his AI Overviews link-tracking numbers and found the share of AI Overviews containing an external link fell sharply to 15.0% of tracked chats, down from roughly 70-71% shortly before — a much steeper and faster move than the gradual link-position decline logged here 2026-12-04 (76.8% on Sep 21 down to 51.8% by Nov 20, tracking where the *first* inline link sits, a different metric). Coverage flags that it's unclear whether this reflects an actual Google behavior change or a tracking/methodology issue in Peec AI's own data; no Google statement was found, and this run could not independently verify the underlying figures (see Evidence). This item predates this log's most recent prior entry (2026-12-14) but was not previously logged here.
+**Corroboration:** Single original data source (Konitzny/Peec AI's own re-run, posted to X) relayed by Search Engine Roundtable and several secondary/aggregator outlets (wpnews.pro, digestai.news, ppcone.cz, blog.rudrakasturi.com) — all tracing back to the same one vendor's dataset, with no second, independently-run tracker reporting the same drop and no stated sample size or methodology. This is below the bar for a well-corroborated signal.
+**What would confirm or kill it:** A second independent AI-citation tracker (e.g., Ahrefs Brand Radar, BrightEdge, another GEO-monitoring vendor) showing the same sharp drop in the same window would strengthen it considerably; Google commenting, or Peec AI acknowledging a tracking error, would resolve it either way. Continued single-source silence would leave it an unverified vendor data point.
+**What this means:** If real, this would be a much bigger and faster swing in AI Overviews' willingness to show outbound links than anything tracked here to date — worth flagging to clients now as a watch item, but do not present the specific 71%-to-15% figures as confirmed Google behavior; re-check against a second data source before using them in any client-facing GEO reporting.
+Sources: [Search Engine Roundtable](https://seroundtable.com/google-ai-overviews-external-links-drop-42743.html)
+Evidence: search-result snippets only — seroundtable.com, searchengineland.com, status.search.google.com, wisevoter.com, and charts.seranking.com were all blocked by the egress proxy this run (DNS resolution failures), so neither the original article nor a live tracker reading could be independently fetched; sourced via search-engine result snippets summarizing the SER piece and its secondary relays.
+
+---
+
 ## 2026-12-14
 
 ### [CHATTER] Barry Schwartz flags "significant signs" of ranking volatility ahead of Google's still-unstarted December core update
