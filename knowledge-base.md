@@ -6,6 +6,16 @@ format and source guidance.
 
 ---
 
+## 2026-12-17
+
+### [CONFIRMED] Google's pre-announced December 2026 core update actually began Dec. 2 — Google disclosed this only on Dec. 16, 14 days late — confirms the Dec. 14 volatility chatter logged here — MAJOR
+Google's Search Status Dashboard was updated December 16, 2026 to say the pre-announced December 2026 core update (pre-announced Nov 24; per this log's 2026-12-07/11/14 entries, repeatedly reported as "not started") actually began rolling out December 2, 2026 — meaning Google ran the update live for two weeks before disclosing it had started. This directly confirms the [CHATTER] item logged here 2026-12-14 (Barry Schwartz flagging "significant signs" of volatility and speculating Google could be live-testing the update): the volatility he was seeing was real, and the update he suspected was quietly already live. Coverage is split on how long the rollout will take to complete: some outlets cite Google's own "up to 3 weeks" guidance (implying substantial completion around Dec 23), while others report the rollout could run as late as Dec 30; neither figure could be independently verified against the dashboard this run (see Evidence).
+**What this means:** Any ranking movement a client saw between Dec 2 and Dec 16 that was attributed to "no known cause" almost certainly has one now — this core update. Re-run any site that moved in that window against Google's stated focus (longer/complex queries and personalized results, per the Nov 24 pre-announcement) rather than guessing. The 14-day gap between rollout and disclosure is itself notable: Google's pre-announcement commitment (a first for a core update) did not translate into real-time transparency once the update was actually live, so don't rely on the dashboard alone to time client communications during this one — watch for the completion notice instead, expected sometime Dec 23-30.
+Sources: [Search Engine Journal](https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/), [Search Engine Roundtable](https://www.seroundtable.com/google-december-2026-core-update-42666.html), [PPC Land](https://ppc.land/google-started-its-december-core-update-14-days-before-saying-so/), [relevantaudience.com](https://www.relevantaudience.com/seo/google-december-2026-core-update-confirmed-january-2027-preannounced/)
+Evidence: search-result snippets only — searchenginejournal.com, seroundtable.com, ppc.land, relevantaudience.com, and archyde.com were all blocked by the egress proxy this run (DNS resolution failures), so Google's own Search Status Dashboard entry could not be independently fetched; sourced via search-engine result snippets summarizing multiple independent outlets' coverage of the same dashboard update.
+
+---
+
 ## 2026-12-15
 
 ### [CHATTER] Third-party tracker reports AI Overviews external links collapsed from ~71% to 15% of responses in days — MAJOR
