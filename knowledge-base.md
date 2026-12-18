@@ -6,6 +6,16 @@ format and source guidance.
 
 ---
 
+## 2026-12-18
+
+### [CONFIRMED] Google now requires sign-in to view search results past page 3 on desktop — breaks many rank-tracking tools — MAJOR
+Since around December 16, 2026, signed-out users on Google Search desktop hit a "Sign in to verify you're a human and see more results" prompt when they reach page 4 of results (jumping straight to page 4 via URL triggers it too, not just paging through). Google confirmed the change on the record to Android Authority, giving only a general reason — "We regularly take steps to protect our services from spam and abuse" — without confirming the widely-assumed anti-scraping motivation. Mobile search appears unaffected so far; this is desktop-only. Independently reported by Android Authority (which secured Google's confirmation), TechSpot, Engadget, Digit, Yahoo Tech, Technobezz, and Search Engine Roundtable, among others — wide, consistent pickup of the same change.
+**What this means:** Any SEO tool or workflow that rank-tracks beyond roughly position 30 by scraping signed-out SERPs is now degraded or broken — expect rank-tracking vendors to need logged-in scraping, API-based access, or to cap reporting depth. Flag to clients that a sudden gap in position-31+ tracking data from mid-December onward is a tooling artifact of this change, not a real ranking or visibility loss.
+Sources: Android Authority, TechSpot, Engadget, Digit, Search Engine Roundtable (see Evidence)
+Evidence: search-result snippets only — androidauthority.com, techspot.com, engadget.com, chipdispatch.com, www.seroundtable.com, and searchengineland.com were all blocked by the egress proxy this run (DNS resolution failures); sourced via search-engine result snippets summarizing independent coverage, including Android Authority's on-record Google statement as relayed in those snippets.
+
+---
+
 ## 2026-12-17
 
 ### [CONFIRMED] Google's pre-announced December 2026 core update actually began Dec. 2 — Google disclosed this only on Dec. 16, 14 days late — confirms the Dec. 14 volatility chatter logged here — MAJOR
